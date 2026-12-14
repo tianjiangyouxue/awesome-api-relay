@@ -25,6 +25,7 @@ API 中转站从 Anthropic/OpenAI/Google 等官方渠道批量采购 API 额度�
 | UU API | uuapi.net | Claude/GPT/Gemini | 支付宝/微信 | 双支付通道 |
 | unity2 | unity2.ai | Claude/GPT | 支付宝/微信/对公 | 企业级 |
 | 硅基流动 | siliconflow.cn | DeepSeek/GLM/Qwen | 支付宝/微信/对公 | 国产正规平台 |
+| iAgent | [ai.iagent.dev](https://ai.iagent.dev/) | GPT/Claude | 待核对 | [Codex](https://ai.iagent.dev/docs/codex) / [Claude Code](https://ai.iagent.dev/docs/claude-code) |
 
 > 完整 56 家中转站榜单、实时检测与 GPT/Claude 价格对比 → [Token雷达排行榜](https://www.tokenpeg.cn/static/ranking/index.html)
 
